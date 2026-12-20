@@ -1,13 +1,16 @@
 <div align="center">
-  <h3>Tech Stack</h3>
-  <img src="https://skillicons.dev/icons?i=rust,c,cpp,go,ts,bun,deno,cmake,git,linux" height="50" />
-  <br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pavelc4/pavelc4/output/banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/pavelc4/pavelc4/output/banner-light.svg" width="100%" alt="Hi, I'm pavelc4">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pavelc4/pavelc4/output/wave-dark.svg">
+    <img src="https://raw.githubusercontent.com/pavelc4/pavelc4/output/wave-light.svg" width="100%" alt="Animated wavy line">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pavelc4/pavelc4/output/stack-dark.svg">
+    <img src="https://raw.githubusercontent.com/pavelc4/pavelc4/output/stack-light.svg" width="590" alt="Programming language icons">
+  </picture>
 </div>
 
 ---
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-</picture>

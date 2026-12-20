@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="40" viewBox="0 0 840 40" role="img" aria-label="Wavy line"><title>Wavy line</title><style>text{font-family:'Google Sans','Roboto','Segoe UI',system-ui,sans-serif}
+.up{animation:up .8s cubic-bezier(.05,.7,.1,1) both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.34,1.56,.64,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}
+.spin-r{transform-box:fill-box;transform-origin:center;animation:spin 28s linear infinite reverse}
+.bob{transform-box:fill-box;transform-origin:center;animation:bob 7s ease-in-out infinite}
+.wave{animation:wave 2.4s linear infinite}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(12deg)}}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-48px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><g class="wave"><path d="M0 20 Q12 8 24 20 T48 20 Q60 8 72 20 T96 20 Q108 8 120 20 T144 20 Q156 8 168 20 T192 20 Q204 8 216 20 T240 20 Q252 8 264 20 T288 20 Q300 8 312 20 T336 20 Q348 8 360 20 T384 20 Q396 8 408 20 T432 20 Q444 8 456 20 T480 20 Q492 8 504 20 T528 20 Q540 8 552 20 T576 20 Q588 8 600 20 T624 20 Q636 8 648 20 T672 20 Q684 8 696 20 T720 20 Q732 8 744 20 T768 20 Q780 8 792 20 T816 20 Q828 8 840 20 T864 20 Q876 8 888 20 T912 20" stroke="#00658c" stroke-width="4" fill="none" stroke-linecap="round"/></g></svg>
