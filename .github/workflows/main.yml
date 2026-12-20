@@ -18,6 +18,9 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - name: checkout
+        uses: actions/checkout@v4
+
       - name: generate snake.svg
         uses: Platane/snk/svg-only@v3
         with:
@@ -25,7 +28,7 @@ jobs:
           outputs: asset/snake.svg?palette=github-dark
 
       - name: generate profile banner and wave
-        run: python build.py
+        run: python3 build.py
 
       - name: push snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
